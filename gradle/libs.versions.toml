@@ -1,7 +1,7 @@
 [versions]
 agp = "9.5.1"
 androidx-activityCompose = "1.13.0"
-compose-plugin = "1.12.2"
+compose-plugin = "1.13.0"
 kotlin = "2.4.21"
 coil = "3.6.3"
 fuel-kotlinx-serialization = "3.0.0-alpha04"
